@@ -1,0 +1,165 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Playwrite PL', sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.main-container {
+    width: 100%;
+    max-width: 800px;
+    background-color: rgb(19, 58, 102);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    color: white;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    color: #0e0372;
+    margin-bottom: 10px;
+}
+#game {
+    color: #cf0606;
+}
+.header p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+#start-btn {
+    background-color: #0e0372;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+}
+#start-btn:hover {
+    background-color: #04043f;
+}
+#game-status {
+    margin-top: 20px;
+    font-size: 1.2em;
+    text-align: center;
+}
+.card-container{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    font-size: 18px;
+    color: #02293a;
+}
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    perspective: 1000px;    
+}
+
+.card {
+    width: 100px;
+    height: 120px;
+    margin: 10px;
+    position: relative;
+    cursor: pointer;
+    transform-style: preserve-3d;
+    transition: transform 0.5s;
+}
+
+.card-front, .card-back {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    backface-visibility: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    border-radius: 10px;
+}
+
+.card-front {
+    background-color: #4CAF50;
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.card-back {
+    background-color: #333;
+    color: white;
+}
+
+.card.flipped {
+    transform: rotateY(180deg);
+}
+
+.card.matched {
+    opacity: 0.5;
+    cursor: default;
+}
+
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    }
+    .card {
+        width: 80px;
+        height: 80px;
+        font-size: 1.5em;
+    }
+    #start-btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.2em;
+    }
+}
+@media (max-width: 400px) {
+    .card-container {
+        grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    }
+    .card {
+        width: 60px;
+        height: 60px;
+        font-size: 1.2em;
+    }
+    #start-btn {
+        padding: 10px;
+        font-size: 1em;
+    }
+}
+@media (max-width: 300px) {
+    .card-container {
+        grid-template-columns: repeat(auto-fill, minmax(50px, 1fr));
+    }
+    .card {
+        width: 50px;
+        height: 50px;
+        font-size: 1em;
+    }
+    #start-btn {
+        padding: 8px;
+        font-size: 0.9em;
+    }
+}

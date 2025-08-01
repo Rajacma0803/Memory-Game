@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+PL:wght@100..400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main container">
+        <header class="header">
+            <h1>Memory <span id="game">Game</span></h1>
+            <p>Test your memory with this fun card matching game!</p>
+            <button id="start-btn">Start Game</button>
+            <div id="game-status"></div>
+        </header>
+        <div class="card-container">
+            <p>Moves: <span id="move-count">0</span></p>
+            <p>Time: <span id="timer">0</span> seconds</p>
+        </div>
+        <div class="game-board" id="game-board">
+            <!-- Cards will be dynamically generated here -->
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
